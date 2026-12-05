@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1019">
+  <title>Pixel Clash 2D</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141725'/%3E%3Cpath d='M17 3 6 18h9l-1 11 12-16h-9z' fill='%23eaff91'/%3E%3C/svg%3E">
+  <!-- STYLE -->
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="wordmark"><span class="brand-icon" aria-hidden="true">ϟ</span> PIXEL CLASH <span class="accent">2D</span></div>
+      <nav aria-label="Game utilities">
+        <button type="button" id="pause" title="Escape" disabled>Pause</button>
+        <button type="button" id="mute" title="M" aria-pressed="false">SFX on</button>
+        <button type="button" id="debug" title="F1 or backtick" aria-pressed="false">Hitboxes</button>
+      </nav>
+    </header>
+    <main>
+      <div class="heading">
+        <h1>Pixel Clash <span>2D</span></h1>
+        <p id="stage-name"></p>
+      </div>
+      <div class="game-layout">
+        <section class="cabinet" aria-label="Arena">
+          <div class="screen">
+            <canvas id="arena" width="960" height="540" aria-label="Pixel Clash fighting arena"></canvas>
+            <div id="announcement" class="announcement" hidden aria-live="polite"></div>
+          </div>
+          <div class="cabinet-footer"><span><span class="status-light"></span> <span id="arena-status">Main menu</span></span><span>60 HZ <span class="divider">/</span> 960 × 540</span></div>
+        </section>
+        <aside class="sidepanel" id="menu" aria-label="Match controls"></aside>
+      </div>
+      <section class="controls" aria-label="Keyboard controls">
+        <div class="control-group">
+          <h2>Player 1</h2>
+          <div><kbd>W A S D</kbd> Move <kbd>F</kbd> Attack <kbd>G</kbd> Defend <kbd>H</kbd> Special</div>
+        </div>
+        <div class="control-group">
+          <h2>Player 2</h2>
+          <div><kbd>↑ ← ↓ →</kbd> Move <kbd>I / Num 1</kbd> Attack <kbd>O / Num 2</kbd> Defend <kbd>P / Num 3</kbd> Special</div>
+        </div>
+        <p>Double-tap toward your opponent to sprint, or away to backstep. Hold forward or up to change your special.</p>
+      </section>
+    </main>
+  </div>
+  <!-- SCRIPT -->
+</body>
+</html>
