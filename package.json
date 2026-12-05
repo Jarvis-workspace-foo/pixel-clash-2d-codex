@@ -1,0 +1,10 @@
+{
+  "name": "pixel-clash-2d",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/simulation.test.js",
+    "test:browser": "npm run build && node --test tests/browser.spec.js"
+  }
+}
